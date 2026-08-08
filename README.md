@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111111,100:00F7FF&height=220&section=header&text=RAGUPATHY%20PATHY&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Data%20Analytics%20Enthusiast&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:111111,100:00F7FF&height=220&section=header&text=RAGUPATHY%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Data%20Analytics%20Enthusiast&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/raghupathy78">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+Real-World+Digital+Solutions+%F0%9F%9A%80;Full+Stack+Web+Development+%F0%9F%8C%90;Python+%7C+SQL+%7C+Power+BI+%F0%9F%93%8A;AI+%26+Generative+AI+Explorer+%F0%9F%A4%96;Always+Learning.+Always+Building.+%E2%9C%A8" alt="Typing SVG" />
